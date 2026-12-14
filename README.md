@@ -24,3 +24,10 @@ Open `http://localhost:4173`.
 - Keep Google Maps contributor photos inside Google's attributed viewer unless separate reuse permission is obtained.
 
 Research notes are maintained separately from this public website repository.
+
+## Publication
+
+Live site: https://raoly-pc.github.io/milto-restaurant-website/
+Repository: https://github.com/raoly-pc/milto-restaurant-website
+
+Published via GitHub Pages from the `main` branch root.
