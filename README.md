@@ -27,7 +27,13 @@ Research notes are maintained separately from this public website repository.
 
 ## Publication
 
-Live site: https://raoly-pc.github.io/milto-restaurant-website/
-Repository: https://github.com/raoly-pc/milto-restaurant-website
+Live site: https://milto-restaurant.pages.dev/
+Source repository (private): https://github.com/raoly-pc/milto-restaurant-website
 
-Published via GitHub Pages from the `main` branch root.
+Published via Cloudflare Pages direct upload of the static files (`index.html`, `styles.css`, `script.js`, `assets/`). The GitHub repository is private and GitHub Pages is not used, so pushes do not publish automatically.
+
+To publish an update, stage only those static files in a clean folder and run:
+
+```powershell
+npx -y wrangler@4 pages deploy <staging-folder> --project-name milto-restaurant --branch main
+```
